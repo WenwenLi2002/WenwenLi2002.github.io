@@ -38,27 +38,31 @@
       <article class="publication" aria-labelledby="bo-title">
         <div class="article-index" aria-hidden="true">01</div>
         <div class="article-main">
-          <div class="research-grid">
-            <div class="research-copy">
-              <p class="venue"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0021999126001695" target="_blank" rel="noopener">Journal of Computational Physics</a><span>558, 114819 · 2026</span></p>
-              <h2 id="bo-title">Bayesian Optimization on Networks</h2>
-              <p class="authors"><strong>Wenwen Li</strong>, <a href="https://sites.google.com/a/uchicago.edu/sanz-alonso/" target="_blank" rel="noopener">Daniel Sanz-Alonso</a>, <a href="https://ruiyiyang.github.io/" target="_blank" rel="noopener">Ruiyi Yang</a></p>
-              <p class="takeaway">Optimizing expensive black-box functions on networks modeled as metric graphs.</p>
-              <p class="description">We develop Bayesian optimization on metric graphs, where query locations can lie along the edges as well as at the vertices. Whittle–Matérn Gaussian process surrogates, defined through stochastic PDEs on the graph, guide sequential evaluations of the objective while respecting the network geometry.</p><p class="description">We establish regret bounds under regularity assumptions and analyze the effects of unknown objective smoothness and finite element approximation of the prior. Experiments cover benchmark functions on a synthetic graph and maximum a posteriori estimation for a source-identification inverse problem on a telecommunication network.</p>
-              <p class="topics">Gaussian processes · Bayesian optimization · Metric graphs</p>
-              <div class="paper-links">
+          <div class="article-heading">
+            <p class="venue"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0021999126001695" target="_blank" rel="noopener">Journal of Computational Physics</a><span>558, 114819 · 2026</span></p>
+            <h2 id="bo-title">Bayesian Optimization on Networks</h2>
+            <p class="authors"><strong>Wenwen Li</strong>, <a href="https://sites.google.com/a/uchicago.edu/sanz-alonso/" target="_blank" rel="noopener">Daniel Sanz-Alonso</a>, <a href="https://ruiyiyang.github.io/" target="_blank" rel="noopener">Ruiyi Yang</a></p>
+          </div>
+          <p class="takeaway">Optimizing expensive black-box objectives on networks.</p>
+          <figure class="research-figure network-figure primary-figure">
+              <button class="figure-button" data-figure="assets/bo-network.png" data-caption="Log-posterior for source identification on a telecommunication network." aria-label="Enlarge the network log-posterior figure">
+                <img src="assets/bo-network.png" alt="Telecommunication metric graph colored by the source-location log-posterior, with colorbar from minus 50 to zero" width="455" height="357" loading="lazy">
+              </button>
+              <figcaption>Log-posterior for source identification on a telecommunication network.</figcaption>
+            </figure>
+          <div class="paper-links">
                 <a href="https://www.sciencedirect.com/science/article/abs/pii/S0021999126001695" target="_blank" rel="noopener">Paper</a>
                 <a href="https://arxiv.org/abs/2510.27643" target="_blank" rel="noopener">arXiv:2510.27643</a>
                 <a href="assets/Bayesian-Optimization-on-Networks-SIAM-AN26.pdf" target="_blank" rel="noopener">Slides</a>
               </div>
+          <details class="research-detail">
+            <summary>More details</summary>
+            <div class="detail-content">
+              <p class="description wide-copy">We develop Bayesian optimization methods for expensive black-box functions on networks modeled as metric graphs. The approach uses Whittle–Matérn Gaussian process priors to incorporate the network geometry and guide sequential evaluations of the objective along the network. We establish regret bounds and analyze how unknown objective smoothness and finite element approximations of the prior affect convergence. Numerical experiments illustrate the method on synthetic benchmarks and a source-identification inverse problem on a telecommunication network, where Bayesian optimization is used to compute a maximum a posteriori estimate.</p>
+              
+              <p class="keywords"><strong>Keywords:</strong> Bayesian optimization, Gaussian processes, metric graphs.</p>
             </div>
-            <figure class="research-figure network-figure">
-              <button class="figure-button" data-figure="assets/bo-network.png" data-caption="Log-posterior for the source-identification experiment on a telecommunication network. Bayesian optimization seeks its maximizer to compute a maximum a posteriori estimate from partial, noisy observations of an elliptic PDE solution." aria-label="Enlarge the network log-posterior figure">
-                <img src="assets/bo-network.png" alt="Telecommunication metric graph colored by the source-location log-posterior, with colorbar from minus 50 to zero" width="455" height="357" loading="lazy">
-              </button>
-              <figcaption>An inverse-problem example: the log-posterior for a source location inferred from partial, noisy observations of an elliptic PDE solution on a telecommunication network.</figcaption>
-            </figure>
-          </div>
+          </details>
         </div>
       </article>
 
@@ -70,29 +74,37 @@
             <h2 id="elliptic-title">Elliptic Bayesian Inverse Problems on Metric Graphs</h2>
             <p class="authors"><a href="https://www.kaust.edu.sa/en/study/faculty/david-bolin" target="_blank" rel="noopener">David Bolin</a>, <strong>Wenwen Li</strong>, <a href="https://sites.google.com/a/uchicago.edu/sanz-alonso/" target="_blank" rel="noopener">Daniel Sanz-Alonso</a></p>
           </div>
-          <p class="takeaway">Recovering spatially varying coefficients on networks, with quantified uncertainty.</p>
-          <p class="description wide-copy">We formulate Bayesian inverse problems for recovering diffusion coefficients in elliptic and fractional elliptic equations from noisy solution measurements. The unknown coefficient is a function along the edges of a metric graph, so inference must account for both the edge geometry and the coupling at vertices.</p><p class="description wide-copy">We establish stability of the forward models and use Whittle–Matérn priors with suitable regularity to prove that the posterior depends continuously on the observed data. Numerical experiments demonstrate coefficient reconstruction and uncertainty quantification for both elliptic and fractional elliptic problems.</p>
-          <div class="paired-figures">
+          <p class="takeaway">Stable Bayesian inference for unknown coefficients in PDEs on networks.</p>
+          <div class="primary-pair">
+<div class="paired-figures">
             <figure class="research-figure">
               <p class="figure-label">Ground truth</p>
-              <button class="figure-button" data-figure="assets/elliptic-truth.png" data-caption="Ground-truth log-conductivity u on the letter-shaped metric graph." aria-label="Enlarge the ground-truth log-conductivity figure">
+              <button class="figure-button" data-figure="assets/elliptic-truth.png" data-caption="Recovering an unknown coefficient on a network from noisy observations." aria-label="Enlarge the ground-truth log-conductivity figure">
                 <img src="assets/elliptic-truth.png" alt="Ground-truth log-conductivity shown by color along the edges of a graph spelling METRIC GRAPH" width="1150" height="722" loading="lazy">
               </button>
             </figure>
             <figure class="research-figure">
               <p class="figure-label">Posterior mean</p>
-              <button class="figure-button" data-figure="assets/elliptic-posterior.png" data-caption="Posterior mean of the log-conductivity u, inferred from noisy solution observations." aria-label="Enlarge the posterior mean reconstruction">
+              <button class="figure-button" data-figure="assets/elliptic-posterior.png" data-caption="Recovering an unknown coefficient on a network from noisy observations." aria-label="Enlarge the posterior mean reconstruction">
                 <img src="assets/elliptic-posterior.png" alt="Posterior mean log-conductivity reconstructed on the same letter-shaped graph, with the original colorbar and axes" width="1150" height="722" loading="lazy">
               </button>
             </figure>
           </div>
-          <p class="shared-caption">Log-conductivity on a letter-shaped metric graph: the true field and its posterior mean inferred from noisy solution observations.</p>
-          <p class="topics">Bayesian inverse problems · Uncertainty quantification · PDEs on networks</p>
+<p class="shared-caption">Recovering an unknown coefficient on a network from noisy observations.</p>
+</div>
           <div class="paper-links">
             <a href="https://doi.org/10.1088/1361-6420/ae544e" target="_blank" rel="noopener">Paper</a>
             <a href="https://arxiv.org/abs/2507.18951" target="_blank" rel="noopener">arXiv:2507.18951</a>
             <a href="https://github.com/WenwenLi2002/Bayesian-Inverse-Problems-on-Metric-Graphs" target="_blank" rel="noopener" aria-label="R reference code for elliptic Bayesian inverse problems">Code · R</a>
           </div>
+          <details class="research-detail">
+            <summary>More details</summary>
+            <div class="detail-content">
+              <p class="description wide-copy">We study Bayesian recovery of spatially varying diffusion coefficients in elliptic and fractional elliptic equations on metric graphs from noisy observations of their solutions. Using Whittle–Matérn Gaussian process priors, we formulate these inverse problems in a way that accounts for the network geometry and coupling at vertices. Stability estimates for the forward models allow us to establish well-posedness of the posterior and its stability under perturbations of the observed data. Numerical experiments demonstrate coefficient reconstruction and uncertainty quantification for both elliptic and fractional elliptic problems.</p>
+              
+              <p class="keywords"><strong>Keywords:</strong> Bayesian inverse problems, elliptic PDEs, metric graphs.</p>
+            </div>
+          </details>
         </div>
       </article>
 
@@ -104,47 +116,59 @@
             <h2 id="operator-title">Adaptive Bayesian Learning of Linear Operators</h2>
             <p class="authors">Jiaheng Chen, <strong>Wenwen Li</strong>, <a href="https://sites.google.com/a/uchicago.edu/sanz-alonso/" target="_blank" rel="noopener">Daniel Sanz-Alonso</a></p>
           </div>
-          <p class="takeaway">Learning linear operators from noisy data while adapting to unknown regularity.</p>
-          <p class="description wide-copy">We study Bayesian learning of bounded linear operators between Sobolev spaces from noisy input-output observations. Under a Gaussian prior on operators, we establish posterior contraction rates in operator norm and quantify how a mismatch between prior and truth regularity affects recovery.</p>
-          <p class="description wide-copy">We then construct a multiscale hierarchical prior whose posterior adapts to unknown input and output regularity and contracts at the minimax rate, up to logarithmic factors. The results connect operator learning with Bayesian nonparametric inference.</p>
-          <p class="topics">Operator learning · Bayesian nonparametrics · Posterior contraction</p>
+          <p class="takeaway">Learning linear operators of unknown regularity from noisy input–output function pairs.</p>
+          <figure class="research-figure operator-figure primary-figure">
+            <button class="figure-button" data-figure="assets/operator-band-structure.png" data-caption="A multiscale hierarchical prior for adaptive operator learning across output resolutions." aria-label="Enlarge the multiscale operator prior diagram">
+              <img src="assets/operator-band-structure.png" alt="Operator blocks arranged by input and output frequency bands, with one regularity pair and data group for each output band" width="800" height="406" loading="lazy">
+            </button>
+            <figcaption>A multiscale hierarchical prior for adaptive operator learning across output resolutions.</figcaption>
+          </figure>
           <div class="paper-links">
             <a href="https://arxiv.org/abs/2612.14302" target="_blank" rel="noopener">arXiv:2612.14302</a>
           </div>
+          <details class="research-detail">
+            <summary>More details</summary>
+            <div class="detail-content">
+              <p class="description wide-copy">We study Bayesian learning of bounded linear operators between Sobolev spaces from noisy input–output data. Starting with a Gaussian operator prior, we establish posterior contraction rates in operator norm and characterize how a mismatch between prior and truth regularity affects recovery. When the regularity is unknown, a hyperprior on a single regularity pair can fail to achieve the optimal rate. This motivates a multiscale hierarchical prior whose regularity parameters vary across output frequency bands. We prove that the resulting posterior adapts to unknown input and output regularity and achieves the minimax rate, up to logarithmic factors.</p>
+              
+              <p class="keywords"><strong>Keywords:</strong> Bayesian operator learning, posterior contraction, hierarchical Bayes, adaptive inference.</p>
+            </div>
+          </details>
         </div>
       </article>
 
       <article class="publication" aria-labelledby="cda-title">
         <div class="article-index" aria-hidden="true">04</div>
         <div class="article-main">
-          <div class="research-grid">
-            <div class="research-copy">
-              <p class="venue">Preprint<span>2026</span></p>
-              <h2 id="cda-title">Continuous Data Assimilation with Learned Surrogate Dynamics</h2>
-              <p class="authors"><strong>Wenwen Li</strong>, <a href="https://sites.google.com/a/uchicago.edu/sanz-alonso/" target="_blank" rel="noopener">Daniel Sanz-Alonso</a></p>
-              <p class="takeaway">Tracking dynamical systems from partial observations using learned models.</p>
-              <p class="description">When dynamics are unknown or expensive to simulate, learned models offer an alternative for data assimilation. We develop a unified finite-dimensional analysis of nudging, which combines a dynamical model with feedback from partial observations to estimate the evolving state.</p><p class="description">We establish conditions for accurate tracking with the true dynamics, then show how learned surrogates retain exponential convergence up to an error floor determined by model error and observation noise. For surrogates learned as vector fields or short-time solution maps, we bound the training data needed for accurate tracking with noiseless observations. Numerical experiments support the analysis.</p>
-              <p class="topics">Data assimilation · Surrogate learning · Error analysis</p>
-              <div class="paper-links">
+          <div class="article-heading">
+            <p class="venue">Preprint<span>2026</span></p>
+            <h2 id="cda-title">Continuous Data Assimilation with Learned Surrogate Dynamics</h2>
+            <p class="authors"><strong>Wenwen Li</strong>, <a href="https://sites.google.com/a/uchicago.edu/sanz-alonso/" target="_blank" rel="noopener">Daniel Sanz-Alonso</a></p>
+          </div>
+          <p class="takeaway">Long-term tracking of reference trajectories from coarse, noisy observations using learned surrogate dynamics.</p>
+          <figure class="research-figure tracking-figure primary-figure">
+              <button class="figure-button" data-figure="assets/cda-tracking-error.png" data-caption="Comparing tracking errors under model misspecification. Noiseless observations." aria-label="Enlarge the state tracking error comparison">
+                <img src="assets/cda-tracking-error.png" alt="Log-scale state tracking error versus time, comparing exact-model AOT, surrogate AOT, and a surrogate free run" width="808" height="508" loading="lazy">
+              </button>
+              <figcaption>Comparing tracking errors under model misspecification.</figcaption>
+            </figure>
+          <div class="paper-links">
                 <a href="https://arxiv.org/abs/2606.00480" target="_blank" rel="noopener">arXiv:2606.00480</a>
                 <a href="https://github.com/WenwenLi2002/continuous-data-assimilation-with-surrogate-dynamics" target="_blank" rel="noopener" aria-label="Python reference code for continuous data assimilation">Code · Python</a>
               </div>
-            </div>
-            <figure class="research-figure tracking-figure">
-              <button class="figure-button" data-figure="assets/cda-tracking-error.png" data-caption="State tracking error in a noiseless-observation solution-map experiment. Blue: exact-model AOT. Orange: learned-surrogate AOT. Green: surrogate free run. Curves are medians; shaded bands show the interquartile range." aria-label="Enlarge the state tracking error comparison">
-                <img src="assets/cda-tracking-error.png" alt="Log-scale state tracking error versus time, comparing exact-model AOT, surrogate AOT, and a surrogate free run" width="808" height="508" loading="lazy">
-              </button>
-              <figcaption>State tracking error for exact-model nudging, surrogate nudging, and a surrogate free run, with noiseless observations.</figcaption>
-            </figure>
-          </div>
-          <details class="experiment-detail">
-            <summary>View coordinate tracking</summary>
-            <figure class="coordinate-result">
-              <button class="figure-button" data-figure="assets/cda-coordinate-tracking.png" data-caption="Coordinates x₁, x₂, and x₃ with exact-model AOT, learned-surrogate AOT, and a surrogate free run. Black is the reference trajectory; colored curves correspond to different initializations. Noiseless-observation solution-map experiment." aria-label="Enlarge the coordinate tracking comparison">
+          <details class="research-detail">
+            <summary>More details</summary>
+            <div class="detail-content">
+              <p class="description wide-copy">We develop a unified framework for continuous data assimilation with learned dynamics, motivated by settings where the true model is unknown or expensive to simulate. For a general class of finite-dimensional dissipative systems, we show that nudging retains exponential tracking up to an error floor determined by surrogate approximation error and observation noise. For surrogates learned as vector fields or short-time solution maps, we further derive sample complexity bounds for accurate tracking with noiseless assimilation observations. Experiments on the 40-dimensional Lorenz–96 system support the theoretical findings and examine how tracking accuracy depends on training sample size and observation resolution.</p>
+              <figure class="coordinate-result">
+              <button class="figure-button" data-figure="assets/cda-coordinate-tracking.png" data-caption="Tracking trajectories from different initial conditions. Noiseless observations." aria-label="Enlarge the coordinate tracking comparison">
                 <img src="assets/cda-coordinate-tracking.png" alt="Nine-panel comparison of three state coordinates: exact-model AOT, surrogate AOT, and free surrogate trajectories" width="1571" height="749" loading="lazy">
               </button>
-              <figcaption>State trajectories from different initial conditions, compared with the reference trajectory in black. Observations are noiseless.</figcaption>
+              <figcaption>Tracking trajectories from different initial conditions.</figcaption>
             </figure>
+<p class="experiment-note">Both examples use noiseless observations.</p>
+              <p class="keywords"><strong>Keywords:</strong> Data assimilation, learned dynamics, nudging, sample complexity.</p>
+            </div>
           </details>
         </div>
       </article>

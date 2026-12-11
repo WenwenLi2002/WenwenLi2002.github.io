@@ -158,3 +158,23 @@ nav a[aria-current="page"]{color:var(--accent);border-bottom:1px solid #cdaeba}
 .cv-preview{width:100%;height:1050px;border:1px solid var(--line);background:var(--soft)}
 @media(max-width:700px){.page-section{padding-top:38.4px}.contact-links{gap:10px 22px}.cv-preview{height:720px}}
 @media print{.site-header nav,.site-footer,.skip-link,dialog,.figure-button::after{display:none}.wrap{width:100%}.intro,.page-section{padding-top:0}.publication{break-inside:avoid}.cv-preview{display:none}}
+
+/* Research summaries, figures, and expandable descriptions. */
+.article-main>.takeaway{max-width:900px;margin-bottom:20px}
+.primary-figure{width:100%;max-width:480px;margin:20px 0}
+.primary-figure.network-figure{max-width:400px;margin-inline:0}
+.primary-figure.network-figure .figure-button{max-width:none}
+.primary-figure.operator-figure{max-width:540px}
+.primary-figure .figure-button img{max-height:320px;object-fit:contain;object-position:left center}
+.primary-pair{max-width:760px;margin:20px 0}
+.primary-pair .paired-figures{margin-top:0}
+.primary-pair .research-figure{width:100%;max-width:400px}
+.article-main>.paper-links{margin-top:20px}
+.research-detail{margin-top:16px;font-size:14px}
+.detail-content{padding-top:16px}
+.detail-content>.description{margin-bottom:16px}
+.keywords{color:var(--muted);font-size:13px;line-height:1.65;margin:16px 0 0;max-width:850px}
+.keywords strong{font-weight:600;color:var(--ink)}
+.detail-content .coordinate-result{max-width:680px;margin-top:24px}
+.experiment-note{font-size:13px;color:var(--muted);margin:10px 0 0}
+@media(max-width:700px){.primary-figure,.primary-pair{margin-top:16px;margin-bottom:16px}.primary-pair .paired-figures{gap:20px}}
